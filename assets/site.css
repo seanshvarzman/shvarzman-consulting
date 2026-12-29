@@ -28,6 +28,9 @@
   .nav .btn{padding:10px 18px}
   @media(max-width:1000px){.nav-links{gap:20px;font-size:.9rem}}
   @media(max-width:860px){.nav-links{gap:14px}.nav .btn{padding:10px 14px}}
+  .nav-links a[aria-current="page"]{color:var(--azure)}
+  @media(max-width:900px){.nav-links a[href$="#clients"]{display:none}}
+  @media(max-width:800px){.nav-links a[href$="#roi"]{display:none}}
   @media(max-width:760px){.nav-links a:not(.btn){display:none}}
   .hero{position:relative;overflow:hidden;background:radial-gradient(1100px 500px at 80% -10%,rgba(45,108,223,.10),transparent 60%),linear-gradient(180deg,#fff,var(--mist))}
   .hero-grid{display:grid;grid-template-columns:1.4fr .6fr;gap:48px;align-items:center;padding-top:20px;padding-bottom:24px}

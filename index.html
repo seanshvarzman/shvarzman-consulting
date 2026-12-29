@@ -222,9 +222,13 @@
   @media(hover:hover){.btn-primary:hover{transform:translateY(-2px);box-shadow:0 18px 34px -12px rgba(45,108,223,.7)}}
   .btn-primary:active{transform:translateY(0) scale(.98);box-shadow:0 10px 24px -12px rgba(45,108,223,.7)}
   /* nav button matches the hero button exactly: blue, white text, lift on hover */
+  .btn-ghost{background:#fff;color:var(--steel);box-shadow:inset 0 0 0 1.5px var(--line)}
+  @media(hover:hover){.btn-ghost:hover{transform:translateY(-2px);box-shadow:inset 0 0 0 1.5px var(--azure)}}
   .nav .btn{padding:10px 18px}
   @media(max-width:1000px){.nav-links{gap:20px;font-size:.9rem}}
   @media(max-width:860px){.nav-links{gap:14px}.nav .btn{padding:10px 14px}}
+  @media(max-width:900px){.nav-links a[href$="#clients"]{display:none}}
+  @media(max-width:800px){.nav-links a[href$="#roi"]{display:none}}
   @media(max-width:760px){.nav-links a:not(.btn){display:none}}
   .hero{position:relative;overflow:hidden;background:radial-gradient(1100px 500px at 80% -10%,rgba(45,108,223,.10),transparent 60%),linear-gradient(180deg,#fff,var(--mist))}
   .hero-grid{display:grid;grid-template-columns:1.4fr .6fr;gap:48px;align-items:center;padding-top:20px;padding-bottom:24px}
@@ -499,11 +503,22 @@
   .testimonial p{font-family:Georgia,'Times New Roman',serif;font-style:italic;font-size:1.05rem;color:var(--ink);margin:0}
   .testimonial cite{display:block;margin-top:8px;font-size:.88rem;color:var(--slate-soft);font-style:normal}
   @media(max-width:760px){.about-wrap{grid-template-columns:1fr;gap:28px}.about-photo{width:160px;height:160px;margin:0 auto}}
-  .about-speak{display:flex;align-items:center;flex-wrap:wrap;gap:8px 16px;margin-top:22px;padding:14px 18px;background:#fff;border:1px solid var(--line);border-radius:14px;max-width:44em}
-  .about-speak .lbl{font-family:'Sora',sans-serif;font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;font-weight:600;color:var(--azure)}
-  .about-speak .txt{flex:1 1 230px;font-size:.96rem;color:var(--slate)}
-  .about-speak a{font-family:'Sora',sans-serif;font-weight:600;font-size:.92rem;color:var(--azure);white-space:nowrap}
-  @media(hover:hover){.about-speak a:hover{text-decoration:underline}}
+  .keynote{background:radial-gradient(900px 420px at 8% -10%,rgba(45,108,223,.42),transparent 60%),radial-gradient(760px 400px at 96% 112%,rgba(22,185,129,.24),transparent 60%),var(--ink);color:#fff}
+  .keynote-inner{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:56px;align-items:center}
+  .keynote .eyebrow{color:#9CC2FF;margin-bottom:14px}
+  .keynote .eyebrow::before{background:#9CC2FF}
+  .keynote h2{color:#fff;font-size:clamp(1.9rem,3.8vw,2.7rem);font-weight:700;margin-bottom:16px}
+  .keynote p{color:#C9D6E8;font-size:1.05rem;line-height:1.7;max-width:34em}
+  .keynote-cta{display:flex;flex-wrap:wrap;align-items:center;gap:14px 22px;margin-top:28px}
+  .keynote-cta .btn-primary{font-size:1.02rem;padding:16px 30px;border-radius:13px}
+  .keynote-cta .more{font-family:'Sora',sans-serif;font-weight:600;font-size:.95rem;color:#9CC2FF;white-space:nowrap}
+  @media(hover:hover){.keynote-cta .more:hover{color:#fff}}
+  .keynote-stats{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+  .keynote-stats li{display:flex;align-items:center;gap:18px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.13);border-radius:16px;padding:18px 22px}
+  .keynote-stats b{flex:0 0 auto;min-width:4.6em;font-family:'Sora',sans-serif;font-weight:800;font-size:1.65rem;line-height:1.1;letter-spacing:-.02em;color:#9CC2FF;background:linear-gradient(90deg,#9CC2FF,#5EE0B5);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+  .keynote-stats span{font-size:.97rem;line-height:1.45;color:#C9D6E8}
+  @media(max-width:880px){.keynote-inner{grid-template-columns:minmax(0,1fr);gap:34px}}
+  @media(max-width:480px){.keynote-stats li{padding:16px 18px;gap:14px}.keynote-stats b{font-size:1.4rem;min-width:4.4em}.keynote-cta .btn-primary{width:100%}}
   /* AI DEFLECTION DEMO */
   .ai-demo{margin-top:26px;max-width:390px;background:#fff;border:1px solid var(--line);border-radius:16px;box-shadow:0 14px 34px -22px rgba(11,31,51,.35);overflow:hidden}
   .ai-demo-head{display:flex;align-items:center;gap:8px;font-family:'Sora';font-weight:600;font-size:.78rem;color:var(--slate-soft);padding:10px 14px;border-bottom:1px solid var(--line);background:var(--mist)}
@@ -566,6 +581,7 @@
       <a href="#process">How I work</a>
       <a href="#about">About</a>
       <a href="#clients">Clients</a>
+      <a href="/speaking/">Speaking</a>
       <a href="#book" class="btn btn-primary">Book a call</a>
     </nav>
   </div>
@@ -581,6 +597,7 @@
       <p class="lead">Transformation and ROI don't have to be hard. I bring the strategy and the hands-on technical delivery to take customer service from on-premise pain to cloud and AI that pays back across service, sales, and the whole enterprise.</p>
       <div class="hero-cta">
         <a href="#book" class="btn btn-primary">Book a 30 min discovery call</a>
+        <a href="/speaking/" class="btn btn-ghost">Invite me for a keynote</a>
       </div>
       <!-- LIVE AI DEFLECTION DEMO -->
       <div class="ai-demo" aria-label="Example of an AI agent resolving a customer request on its own">
@@ -859,7 +876,6 @@
       <h2>I started answering the phones. Now I redesign how they're answered.</h2>
       <p class="entity">Shvarzman Consulting is an independent contact center, AI and Salesforce consultancy based in Miami, FL, founded by Sean Shvarzman. It helps enterprises move customer service from on-premise systems to Salesforce Service Cloud, Service Cloud Voice, Agentforce AI and modern CCaaS platforms, covering strategy, architecture and hands-on build.</p>
       <p>I began my career as a call center agent, taught myself the systems behind the queue, and became a Senior Principal leading contact center transformations for billion-dollar brands. I've sat in the agent's seat, the architect's seat, and the boardroom. And I'm the generation your customers belong to. I know how they expect to self-serve, because I am that customer. <a href="/about/">More about how I work →</a></p>
-      <div class="about-speak"><span class="lbl">Speaking</span><span class="txt">Available for keynotes, panels and podcasts on AI, tech and careers.</span><a href="/speaking/">Invite me to speak →</a></div>
       <!-- TESTIMONIAL: when a real client quote is ready, restore this block with the real text:
       <blockquote class="testimonial">
         <p>Quote text</p>
@@ -867,6 +883,25 @@
       </blockquote>
       -->
     </div>
+  </div>
+</section>
+
+<section class="keynote" id="speaking">
+  <div class="wrap keynote-inner">
+    <div class="reveal">
+      <span class="eyebrow">Speaking</span>
+      <h2>Book me for your next keynote.</h2>
+      <p>I speak about AI, contact centers, tech and careers as a Gen Z founder who builds what he talks about. Conferences, company events, panels, webinars and podcasts.</p>
+      <div class="keynote-cta">
+        <a href="/speaking/" class="btn btn-primary">Invite me for a keynote</a>
+        <a href="/speaking/#topics" class="more">What I talk about →</a>
+      </div>
+    </div>
+    <ul class="keynote-stats reveal d1">
+      <li><b>400K+</b><span>followers across social media</span></li>
+      <li><b>5 years</b><span>from starting out to Senior Principal</span></li>
+      <li><b>30+</b><span>enterprise CX programs delivered</span></li>
+    </ul>
   </div>
 </section>
 
