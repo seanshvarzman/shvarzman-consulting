@@ -451,8 +451,8 @@
   .f-op{font-family:'Sora';font-weight:800;color:var(--azure);font-size:1.1rem}
   .f-break{flex-basis:100%;height:0}
   .f-result{font-family:'Sora',sans-serif;font-weight:700;font-size:.95rem;line-height:1.2;letter-spacing:-.01em;color:#fff;background:linear-gradient(135deg,var(--steel),var(--azure));border-radius:9px;padding:8px 16px;box-shadow:0 10px 24px -12px rgba(45,108,223,.6)}
-  @media(max-width:880px){.cycle-wrap{grid-template-columns:1fr;gap:40px}.cycle{width:300px;height:300px}}
-  @media(max-width:480px){.cycle{width:248px;height:248px}}
+  @media(max-width:880px){.cycle-wrap{grid-template-columns:1fr;gap:40px}.cycle{width:300px;height:300px}.cycle .core{inset:35%}}
+  @media(max-width:480px){.cycle{width:248px;height:248px}.cycle .core{inset:37%;font-size:.74rem}.node .ring{margin-bottom:4px}.node .nlabel{font-size:.74rem}}
   .impact-wrap{display:grid;grid-template-columns:1fr auto 1fr;align-items:stretch}
   .state{border-radius:var(--radius);padding:30px 28px}
   .state.before{background:#fff;border:1px solid var(--line)}
@@ -483,6 +483,9 @@
   @media(max-width:520px){.client{flex:0 0 calc(50% - 7px)}}
   .book{background:linear-gradient(135deg,var(--steel),var(--ink));color:#fff;border-radius:26px;padding:60px 48px;text-align:center;position:relative;overflow:hidden}
   .book::after{content:"";position:absolute;inset:0;background:radial-gradient(560px 280px at 80% 0%,rgba(45,108,223,.35),transparent 60%);pointer-events:none}
+  .book-alt{text-align:center;margin:16px auto 0;font-size:.93rem;color:var(--slate-soft)}
+  .book-alt a{color:var(--azure);font-weight:600}
+  @media(max-width:375px){#calendly-embed{margin-left:-28px;margin-right:-28px}}
   .book h2{color:#fff;font-size:clamp(1.7rem,3.2vw,2.3rem);position:relative}
   .book p{color:#C7D6E8;max-width:32em;margin:14px auto 26px;font-size:1.05rem;position:relative}
   .book .btn-primary{background:#fff;color:var(--steel);position:relative;font-size:1rem;padding:15px 30px}
@@ -523,7 +526,9 @@
   .ai-demo{margin-top:26px;max-width:390px;background:#fff;border:1px solid var(--line);border-radius:16px;box-shadow:0 14px 34px -22px rgba(11,31,51,.35);overflow:hidden}
   .ai-demo-head{display:flex;align-items:center;gap:8px;font-family:'Sora';font-weight:600;font-size:.78rem;color:var(--slate-soft);padding:10px 14px;border-bottom:1px solid var(--line);background:var(--mist)}
   .ai-demo-head .dot{width:8px;height:8px;border-radius:50%;background:#378ADD;flex:0 0 auto}
-  .ai-demo-body{padding:14px;min-height:248px;display:flex;flex-direction:column;gap:8px}
+  .ai-demo-body{padding:14px;min-height:266px;display:flex;flex-direction:column;gap:8px}
+  @media(max-width:445px){.ai-demo-body{min-height:306px}}
+  @media(max-width:389px){.ai-demo-body{min-height:346px}}
   .ai-msg{max-width:84%;padding:8px 12px;border-radius:12px;font-size:.86rem;line-height:1.45;opacity:0;transform:translateY(6px);transition:opacity .35s ease,transform .35s ease}
   .ai-msg.show{opacity:1;transform:none}
   .ai-msg.cust{align-self:flex-end;background:var(--cloud);color:var(--ink);border-bottom-right-radius:4px;text-align:left}
@@ -548,6 +553,7 @@
   .calc-card .l{font-size:.85rem;color:var(--slate-soft);margin-top:6px}
   .calc-note{font-size:.8rem;color:var(--slate-soft);margin-top:18px;text-align:center}
   .calc-cta{text-align:center;margin-top:18px}
+  @media(max-width:400px){.calc-cta .btn{white-space:normal}}
   .btn-navy{background:#1E3A5F;color:#fff;box-shadow:0 12px 28px -14px rgba(30,58,95,.6)}
   @media(hover:hover){.btn-navy:hover{transform:translateY(-2px);box-shadow:0 16px 32px -14px rgba(30,58,95,.65)}}
   .btn-navy:active{transform:translateY(0) scale(.98)}
@@ -561,6 +567,7 @@
   .book-pill.on{opacity:1;transform:none;pointer-events:auto}
   @media(hover:hover){.book-pill:hover{background:#16324F}}
 </style>
+<noscript><style>.reveal,.reveal-sec{opacity:1!important;transform:none!important}</style></noscript>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -869,7 +876,7 @@
 <section id="about" class="tint">
   <div class="wrap about-wrap reveal-sec">
     <div class="about-photo-col">
-      <img id="aboutPhoto" class="about-photo" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" alt="Sean Shvarzman" loading="lazy">
+      <img id="aboutPhoto" class="about-photo" src="/assets/sean-shvarzman.jpg" width="400" height="400" alt="Sean Shvarzman" loading="lazy">
     </div>
     <div class="about-copy">
       <span class="eyebrow">Who you're working with</span>
@@ -986,6 +993,7 @@
     <div id="calendly-embed" class="calendly-inline-widget"
          data-url="https://calendly.com/sean777111/ccaas-crm-master-discovery-call?hide_gdpr_banner=1&primary_color=2d6cdf"
          style="min-width:320px;height:720px;margin-top:26px;"></div>
+    <p class="book-alt">Calendar not loading? <a href="https://calendly.com/sean777111/ccaas-crm-master-discovery-call" target="_blank" rel="noopener">Open the booking page</a> or email <a href="mailto:Sean@shvarzmanconsulting.com">Sean@ShvarzmanConsulting.com</a>.</p>
   </div>
 </section>
 

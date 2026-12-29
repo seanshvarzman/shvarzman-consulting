@@ -306,6 +306,7 @@
   .calc-card .l{font-size:.85rem;color:var(--slate-soft);margin-top:6px}
   .calc-note{font-size:.8rem;color:var(--slate-soft);margin-top:18px;text-align:center}
   .calc-cta{text-align:center;margin-top:18px}
+  @media(max-width:400px){.calc-cta .btn{white-space:normal}}
   .btn-navy{background:#1E3A5F;color:#fff;box-shadow:0 12px 28px -14px rgba(30,58,95,.6)}
   @media(hover:hover){.btn-navy:hover{transform:translateY(-2px);box-shadow:0 16px 32px -14px rgba(30,58,95,.65)}}
   .btn-navy:active{transform:translateY(0) scale(.98)}
