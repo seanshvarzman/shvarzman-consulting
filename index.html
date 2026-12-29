@@ -499,6 +499,11 @@
   .testimonial p{font-family:Georgia,'Times New Roman',serif;font-style:italic;font-size:1.05rem;color:var(--ink);margin:0}
   .testimonial cite{display:block;margin-top:8px;font-size:.88rem;color:var(--slate-soft);font-style:normal}
   @media(max-width:760px){.about-wrap{grid-template-columns:1fr;gap:28px}.about-photo{width:160px;height:160px;margin:0 auto}}
+  .about-speak{display:flex;align-items:center;flex-wrap:wrap;gap:8px 16px;margin-top:22px;padding:14px 18px;background:#fff;border:1px solid var(--line);border-radius:14px;max-width:44em}
+  .about-speak .lbl{font-family:'Sora',sans-serif;font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;font-weight:600;color:var(--azure)}
+  .about-speak .txt{flex:1 1 230px;font-size:.96rem;color:var(--slate)}
+  .about-speak a{font-family:'Sora',sans-serif;font-weight:600;font-size:.92rem;color:var(--azure);white-space:nowrap}
+  @media(hover:hover){.about-speak a:hover{text-decoration:underline}}
   /* AI DEFLECTION DEMO */
   .ai-demo{margin-top:26px;max-width:390px;background:#fff;border:1px solid var(--line);border-radius:16px;box-shadow:0 14px 34px -22px rgba(11,31,51,.35);overflow:hidden}
   .ai-demo-head{display:flex;align-items:center;gap:8px;font-family:'Sora';font-weight:600;font-size:.78rem;color:var(--slate-soft);padding:10px 14px;border-bottom:1px solid var(--line);background:var(--mist)}
@@ -854,6 +859,7 @@
       <h2>I started answering the phones. Now I redesign how they're answered.</h2>
       <p class="entity">Shvarzman Consulting is an independent contact center, AI and Salesforce consultancy based in Miami, FL, founded by Sean Shvarzman. It helps enterprises move customer service from on-premise systems to Salesforce Service Cloud, Service Cloud Voice, Agentforce AI and modern CCaaS platforms, covering strategy, architecture and hands-on build.</p>
       <p>I began my career as a call center agent, taught myself the systems behind the queue, and became a Senior Principal leading contact center transformations for billion-dollar brands. I've sat in the agent's seat, the architect's seat, and the boardroom. And I'm the generation your customers belong to. I know how they expect to self-serve, because I am that customer. <a href="/about/">More about how I work →</a></p>
+      <div class="about-speak"><span class="lbl">Speaking</span><span class="txt">Available for keynotes, panels and podcasts on AI in customer service.</span><a href="/speaking/">Invite me to speak →</a></div>
       <!-- TESTIMONIAL: when a real client quote is ready, restore this block with the real text:
       <blockquote class="testimonial">
         <p>Quote text</p>
@@ -954,7 +960,7 @@
 <footer>
   <div class="wrap foot">
     <a href="#top" class="brand"><span class="mark">SS</span> Shvarzman Consulting</a>
-    <nav class="foot-links" aria-label="Site"><a href="/services/">All services</a><a href="/salesforce-service-cloud-voice/">Service Cloud Voice</a><a href="/agentforce/">Agentforce</a><a href="/ccaas-migration/">CCaaS migration</a><a href="/ai-deflection-roi-calculator/">ROI calculator</a><a href="/about/">About Sean</a></nav>
+    <nav class="foot-links" aria-label="Site"><a href="/services/">All services</a><a href="/salesforce-service-cloud-voice/">Service Cloud Voice</a><a href="/agentforce/">Agentforce</a><a href="/ccaas-migration/">CCaaS migration</a><a href="/ai-deflection-roi-calculator/">ROI calculator</a><a href="/about/">About Sean</a><a href="/speaking/">Speaking</a></nav>
     <div class="contact">Miami, FL · <a href="mailto:Sean@shvarzmanconsulting.com">Sean@ShvarzmanConsulting.com</a> · (305) 746-8405 · <a href="https://www.linkedin.com/in/sean-shvarzman-733a7818a/" target="_blank" rel="noopener">LinkedIn</a></div>
   </div>
 </footer>

@@ -395,3 +395,42 @@
 .opt-links{text-align:center;margin-top:22px;font-size:.95rem;color:var(--slate-soft)}
 .opt-links a{color:var(--azure);font-weight:500;margin:0 7px;white-space:nowrap}
 @media(max-width:900px){.opt-grid{grid-template-columns:1fr}}
+
+/* Speaking page */
+.hero-split{display:grid;grid-template-columns:minmax(0,1fr) 220px;gap:44px;align-items:center}
+.hero-photo{width:220px;height:220px;border-radius:26px;object-fit:cover;box-shadow:var(--shadow)}
+.page-hero .eyebrow{margin-bottom:14px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:0!important;padding:0;list-style:none}
+.chips li{background:var(--mist);border:1px solid var(--line);border-radius:999px;padding:7px 14px;font-size:.9rem;line-height:1.35;color:var(--steel);font-weight:500;margin:0}
+.fmt-cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 44px}
+.fmt-cols h2{margin-top:0}
+.article .fmt-note{margin:26px 0 0;font-size:.95rem;color:var(--slate-soft)}
+.talk-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.talk-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:26px 24px;display:flex;flex-direction:column}
+.talk-card .tag{display:inline-block;font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;font-weight:600;color:var(--azure);margin-bottom:10px}
+.talk-card h3{font-size:1.18rem;margin:0 0 10px;line-height:1.3}
+.talk-card p{font-size:.96rem;color:var(--slate);margin:0 0 16px;line-height:1.6}
+.talk-card ul{margin:auto 0 0;padding:14px 0 0;border-top:1px solid var(--line);list-style:none;font-size:.93rem;color:var(--ink)}
+.talk-card li{position:relative;padding-left:18px;margin-bottom:6px;line-height:1.45}
+.talk-card li:last-child{margin-bottom:0}
+.talk-card li::before{content:"";position:absolute;left:0;top:.5em;width:7px;height:7px;border-radius:50%;background:var(--azure)}
+.talk-note{text-align:center;margin:24px auto 0;max-width:40em;font-size:.95rem;color:var(--slate-soft)}
+.invite-grid{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:18px;align-items:stretch}
+.invite-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:30px 28px}
+.invite-card.main{border-color:var(--azure);box-shadow:var(--shadow)}
+.invite-card .eyebrow{margin-bottom:12px}
+.invite-card h2{font-size:clamp(1.45rem,2.6vw,1.9rem);margin:0 0 10px}
+.invite-card h3{font-size:1.15rem;margin:0 0 10px;line-height:1.3}
+.invite-card p{color:var(--slate);font-size:.98rem;line-height:1.65;margin:0 0 16px}
+.invite-list{margin:0 0 22px;padding:0;list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 20px;font-size:.95rem;color:var(--ink)}
+.invite-list li{position:relative;padding-left:22px;line-height:1.45}
+.invite-list li::before{content:"";position:absolute;left:2px;top:.28em;width:10px;height:6px;border-left:2px solid var(--azure);border-bottom:2px solid var(--azure);transform:rotate(-45deg)}
+.invite-actions{display:flex;flex-wrap:wrap;gap:10px 12px;align-items:center}
+.invite-actions button.btn{line-height:inherit}
+.invite-card .invite-mail{font-size:.92rem;color:var(--slate-soft);margin:14px 0 0}
+.invite-mail a,.bio-more{color:var(--azure);font-weight:600}
+.bio-more{font-size:.93rem;margin-left:4px}
+.bio-box{background:var(--mist);border:1px solid var(--line);border-radius:var(--radius);padding:22px 24px;margin:0 0 16px}
+.article .bio-box p{margin:0}
+@media(max-width:900px){.talk-grid,.invite-grid{grid-template-columns:1fr}}
+@media(max-width:720px){.hero-split{grid-template-columns:1fr;gap:22px}.hero-photo{width:120px;height:120px;border-radius:20px;order:-1}.fmt-cols{grid-template-columns:1fr}.invite-list{grid-template-columns:1fr}.invite-card{padding:24px 20px}}

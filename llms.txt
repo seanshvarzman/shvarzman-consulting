@@ -15,6 +15,7 @@
 - [Five9 with Service Cloud Voice](https://shvarzmanconsulting.com/five9-with-service-cloud-voice/): inbound in Salesforce, when the dialer keeps Five9 in place, and when to consolidate.
 - [NICE CXone with Service Cloud Voice](https://shvarzmanconsulting.com/nice-cxone-with-service-cloud-voice/): keep workforce engagement under Service Cloud Voice, move the desktop, or consolidate.
 - [About Sean Shvarzman](https://shvarzmanconsulting.com/about/): background, how I work, platforms, industries and clients.
+- [Speaking](https://shvarzmanconsulting.com/speaking/): talk topics, formats, speaker bio and how to invite Sean Shvarzman to speak on AI in customer service.
 
 ## Contact
 
